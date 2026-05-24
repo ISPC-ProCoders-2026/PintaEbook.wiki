@@ -33,7 +33,7 @@
 
 ---
 
-## ⚙️ Backend
+##  Backend
 - [[Arquitectura Backend]]
 - [[API]]
 - [[Authentication]]
