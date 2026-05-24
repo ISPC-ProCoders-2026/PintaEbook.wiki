@@ -5,8 +5,6 @@
 
 - [[Visión General]]
 
----
-
 ##  Desarrollo
 - [[Arquitectura General]]
 - [[Dailys]]
