@@ -2,7 +2,6 @@
 
 ##  Proyecto
 - [[Home]]
-
 - [[Visión General]]
 
 ##  Desarrollo
