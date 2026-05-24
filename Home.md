@@ -1,11 +1,9 @@
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-94cb800a-7fff-fb07-ae86-59b65ad236b3"><div dir="ltr" style="margin-left:0pt;" align="left">
-TECNICATURA SUPERIOR ENDesarrollo de Software |  
--- | --
-PROYECTO PINTA EBOOK
-INTEGRANTES:- Daniel Nicolás Paez- DNI: 44672021- Juan Pablo Sánchez Brandán- ⁠DNI: 44.444.091- Juan Ignacio Gioda- DNI: 44274938- Cristian Isaac Vargas- DNI: 36232100- Francisco Toro- DNI: 41117371                                                                                                                - Nahuel Argandoña- DNI: 37732587
+# 📚 PintaEbook
 
-</div></b><!--EndFragment-->
-</body>
-</html>
+## ¿Quiénes somos?
+
+Somos **ISPC ProCoders 2026**, un equipo de estudiantes de Desarrollo de Software enfocado en el diseño y construcción de soluciones tecnológicas innovadoras con impacto real.
+
+## ¿Qué estamos construyendo?
+
+**PintaEbook** es una plataforma impulsada por inteligencia artificial orientada a facilitar la creación de ebooks profesionales. Nuestro objetivo es permitir que creadores de contenido, emprendedores y autores transformen ideas en publicaciones digitales mediante herramientas de generación de texto, diseño y automatización.
