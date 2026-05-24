@@ -5,5 +5,4 @@
 ##  Desarrollo
 - [[Arquitectura General]]
 - [[Dailys]]
-- [[Git Flow]]
 - [[Testing]]
