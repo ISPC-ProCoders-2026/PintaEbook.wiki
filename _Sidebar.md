@@ -1,6 +1,4 @@
-# 📚 Wiki
-
-##  Proyecto
+##  📚Wiki del Proyecto
 - [[Home]]
 - [[Visión General]]
 
