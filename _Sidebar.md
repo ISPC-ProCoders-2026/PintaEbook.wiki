@@ -1,13 +1,13 @@
 # 📚 Wiki
 
-## 🚀 Proyecto
+##  Proyecto
 - [[Home]]
 - [[Visión General]]
 - [[Roadmap]]
 
 ---
 
-## 🏗️ Arquitectura
+##  Arquitectura
 - [[Arquitectura General]]
 - [[CQRS]]
 - [[Multitenancy]]
@@ -16,7 +16,7 @@
 
 ---
 
-## 💻 Desarrollo
+##  Desarrollo
 - [[Setup]]
 - [[Variables de Entorno]]
 - [[Convenciones]]
@@ -25,7 +25,7 @@
 
 ---
 
-## 🖥️ Frontend
+##  Frontend
 - [[Arquitectura Frontend]]
 - [[Componentes]]
 - [[Routing]]
@@ -41,7 +41,7 @@
 
 ---
 
-## 🤖 Motor IA
+##  Motor IA
 - [[Prompts]]
 - [[Generación de Texto]]
 - [[Generación de Imágenes]]
@@ -49,7 +49,7 @@
 
 ---
 
-## 📦 Ebook Builder
+##  Ebook Builder
 - [[Templates]]
 - [[Editor]]
 - [[Exportación PDF]]
@@ -57,7 +57,7 @@
 
 ---
 
-## 🔌 Integraciones
+##  Integraciones
 - [[OAuth]]
 - [[Email]]
 - [[Pagos]]
@@ -65,6 +65,6 @@
 
 ---
 
-## ❓ Ayuda
+##  Ayuda
 - [[FAQ]]
 - [[Troubleshooting]]
