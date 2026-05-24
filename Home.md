@@ -1,6 +1,6 @@
 # 📚 PintaEbook
 
-# Documento del Proyecto ABP
+## Documento del Proyecto ABP
 [Pintaebook ABP](https://docs.google.com/document/d/1pwdwjVENLk1Z_vvjhufJ5iWyAJZ3Y5cqFNUZpALir3M/edit?tab=t.0)
 
 ## ¿Quiénes somos?
