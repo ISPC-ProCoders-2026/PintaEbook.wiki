@@ -1,6 +1,6 @@
 ##  📚Wiki del Proyecto
 - [[Home]]
-- [[Visión General]]
+- [[Documentación]]
 
 ##  Desarrollo
 - [[Arquitectura General]]
