@@ -2,6 +2,9 @@
 
 ## Documento del Proyecto ABP
 [Pintaebook ABP](https://docs.google.com/document/d/1pwdwjVENLk1Z_vvjhufJ5iWyAJZ3Y5cqFNUZpALir3M/edit?tab=t.0)
+[Diagra de Gantt](canva.com/design/DAHKKg6nuHI/RFyRcslho4v3VZCyn3WBrQ/edit?utm_content=DAHKKg6nuHI&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
+
 
 ## ¿Quiénes somos?
 
