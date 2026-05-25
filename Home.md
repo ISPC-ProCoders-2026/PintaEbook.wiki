@@ -2,7 +2,7 @@
 
 ## Documentación del Proyecto ABP
 - [Pintaebook ABP Documento general](https://docs.google.com/document/d/1pwdwjVENLk1Z_vvjhufJ5iWyAJZ3Y5cqFNUZpALir3M/edit?tab=t.0)
-- [Diagra de Gantt](https://www.canva.com/design/DAHKKg6nuHI/RFyRcslho4v3VZCyn3WBrQ/edit)
+- [Diagrama de Gantt](https://www.canva.com/design/DAHKKg6nuHI/RFyRcslho4v3VZCyn3WBrQ/edit)
 - [Plan de gestión de riesgos](https://docs.google.com/document/d/15BcFaIW5QSrF4fx-AWDiZfVtf7-hIFqzZ7vU6EziSfA/edit?tab=t.0)
 - [Plan de gestión de comunicaciones](https://docs.google.com/document/d/1UIBjJBcDTVtk2c2vUYoGaCULEkqTOtOo_oZ7Ym2KiPM/edit?tab=t.0)
 - [Definition of Done](https://docs.google.com/document/d/1ugv1vTR88eVRUDv3pQRIyMzbi22vpFX9ek-6XGYomTk/edit?tab=t.0)
