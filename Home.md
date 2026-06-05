@@ -8,7 +8,7 @@
 - [Definition of Done](https://docs.google.com/document/d/1ugv1vTR88eVRUDv3pQRIyMzbi22vpFX9ek-6XGYomTk/edit?tab=t.0)
 - https://docs.google.com/document/d/1fUDs8DjiN8sH13FiEZjwTiZKQj9EFrzSfxS9ytQVvXY/edit?tab=t.0#heading=h.j8k9j9rcsqu
 - [Documentación técnica de arquitectura horizontal](https://docs.google.com/document/d/11aIKxJjWyE9tqJF1RWbTvKoYTpHOrXSv0ohL9gI-jfk/edit?tab=t.0)
-- [Plan de Mitigación y Mantenimiento Técnico](https://docs.google.com/document/d/1fUDs8DjiN8sH13FiEZjwTiZKQj9EFrzSfxS9ytQVvXY/edit?tab=t.0#heading=h.j8k9j9rcsqu)
+- [Plan de Mitigación y Mantenimiento Técnico](https://docs.google.com/document/d/1fUDs8DjiN8sH13FiEZjwTiZKQj9EFrzSfxS9ytQVvXY/edit?usp=sharing)
 
 ## ¿Quiénes somos?
 
