@@ -6,7 +6,6 @@
 - [Plan de gestión de riesgos](https://docs.google.com/document/d/15BcFaIW5QSrF4fx-AWDiZfVtf7-hIFqzZ7vU6EziSfA/edit?tab=t.0)
 - [Plan de gestión de comunicaciones](https://docs.google.com/document/d/1UIBjJBcDTVtk2c2vUYoGaCULEkqTOtOo_oZ7Ym2KiPM/edit?tab=t.0)
 - [Definition of Done](https://docs.google.com/document/d/1ugv1vTR88eVRUDv3pQRIyMzbi22vpFX9ek-6XGYomTk/edit?tab=t.0)
-- https://docs.google.com/document/d/1fUDs8DjiN8sH13FiEZjwTiZKQj9EFrzSfxS9ytQVvXY/edit?tab=t.0#heading=h.j8k9j9rcsqu
 - [Documentación técnica de arquitectura horizontal](https://docs.google.com/document/d/11aIKxJjWyE9tqJF1RWbTvKoYTpHOrXSv0ohL9gI-jfk/edit?tab=t.0)
 - [Plan de Mitigación y Mantenimiento Técnico](https://docs.google.com/document/d/1fUDs8DjiN8sH13FiEZjwTiZKQj9EFrzSfxS9ytQVvXY/edit?usp=sharing)
 
