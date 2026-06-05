@@ -8,8 +8,11 @@
 - [Definition of Done](https://docs.google.com/document/d/1ugv1vTR88eVRUDv3pQRIyMzbi22vpFX9ek-6XGYomTk/edit?tab=t.0)
 - [Documentación técnica de arquitectura horizontal](https://docs.google.com/document/d/11aIKxJjWyE9tqJF1RWbTvKoYTpHOrXSv0ohL9gI-jfk/edit?tab=t.0)
 - [Plan de Mitigación y Mantenimiento Técnico](https://docs.google.com/document/d/1fUDs8DjiN8sH13FiEZjwTiZKQj9EFrzSfxS9ytQVvXY/edit?usp=sharing)
-
+- [Figma](https://www.figma.com/design/0xaNjbmkFBdcZ3I66gKNES/Interfaz-de-Usuario-Sprint-1?node-id=1-2&t=83aHcBDsIeDh3xeN-1)
+- [Informe de Evaluación de Impacto Ambiental (EIA)](https://docs.google.com/document/d/1XwFO-oOE88EyUZxnt8I8cGDTsk8ESAg1n2clPfVnPqc/edit?usp=sharing)
 ## ¿Quiénes somos?
+
+
 
 Somos **ISPC ProCoders 2026**, un equipo de estudiantes de Desarrollo de Software enfocado en el diseño y construcción de soluciones tecnológicas innovadoras con impacto real.
 
