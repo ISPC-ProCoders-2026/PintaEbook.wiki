@@ -10,6 +10,7 @@
 - [Plan de Mitigación y Mantenimiento Técnico](https://docs.google.com/document/d/1fUDs8DjiN8sH13FiEZjwTiZKQj9EFrzSfxS9ytQVvXY/edit?usp=sharing)
 - [Logo PintaEbook](https://www.canva.com/design/DAHK56j_fWE/kp31thvXvhqZ0RvsGS41dg/edit)
 - [User Persona en Figma](https://www.figma.com/design/0xaNjbmkFBdcZ3I66gKNES/Interfaz-de-Usuario?node-id=222-3&p=f&t=spNgFQD2VyOAZYKv-0)
+- [UserFlow](https://www.figma.com/design/0xaNjbmkFBdcZ3I66gKNES/Interfaz-de-Usuario?node-id=222-2&p=f&t=spNgFQD2VyOAZYKv-0)
 - [UI Kit en Figma](https://www.figma.com/design/0xaNjbmkFBdcZ3I66gKNES/Interfaz-de-Usuario-Sprint-1?node-id=1-2&t=83aHcBDsIeDh3xeN-1)
 - [Wireframes(baja fidelidad) en Figma](https://www.figma.com/design/0xaNjbmkFBdcZ3I66gKNES/Interfaz-de-Usuario-Sprint-1?node-id=1-3&p=f&t=spNgFQD2VyOAZYKv-0)
 - [Informe de Evaluación de Impacto Ambiental (EIA)](https://docs.google.com/document/d/1XwFO-oOE88EyUZxnt8I8cGDTsk8ESAg1n2clPfVnPqc/edit?usp=sharing)
