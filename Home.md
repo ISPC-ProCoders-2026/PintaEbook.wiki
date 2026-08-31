@@ -12,7 +12,8 @@
 - [User Persona](https://www.figma.com/design/0xaNjbmkFBdcZ3I66gKNES/Interfaz-de-Usuario?node-id=222-3&p=f&t=spNgFQD2VyOAZYKv-0)
 - [UserFlow](https://www.figma.com/design/0xaNjbmkFBdcZ3I66gKNES/Interfaz-de-Usuario?node-id=222-2&p=f&t=spNgFQD2VyOAZYKv-0)
 - [UI Kit](https://www.figma.com/design/0xaNjbmkFBdcZ3I66gKNES/Interfaz-de-Usuario-Sprint-1?node-id=1-2&t=83aHcBDsIeDh3xeN-1)
-- [Wireframes(baja fidelidad)](https://www.figma.com/design/0xaNjbmkFBdcZ3I66gKNES/Interfaz-de-Usuario-Sprint-1?node-id=1-3&p=f&t=spNgFQD2VyOAZYKv-0)
+- [Wireframes (Baja fidelidad)](https://www.figma.com/design/0xaNjbmkFBdcZ3I66gKNES/Interfaz-de-Usuario-Sprint-1?node-id=1-3&p=f&t=spNgFQD2VyOAZYKv-0)
+- [Wireframes (Alta fidelidad)](https://www.figma.com/design/0xaNjbmkFBdcZ3I66gKNES/Interfaz-de-Usuario?node-id=1-4&p=f&t=pYtnR8myY6RNxIig-0)
 - [Informe de Evaluación de Impacto Ambiental (EIA)](https://docs.google.com/document/d/1XwFO-oOE88EyUZxnt8I8cGDTsk8ESAg1n2clPfVnPqc/edit?usp=sharing)
 ## ¿Quiénes somos?
 
@@ -25,7 +26,6 @@ Somos **ISPC ProCoders 2026**, un equipo de estudiantes de Desarrollo de Softwar
 - Daniel Nicolás Paez — DNI: 44.672.021  
 - Juan Pablo Sánchez Brandán — DNI: 44.444.091  
 - Juan Ignacio Gioda — DNI: 44.274.938  
-- Cristian Isaac Vargas — DNI: 36.232.100  
 - Francisco Toro — DNI: 41.117.371  
 - Nahuel Argandoña — DNI: 37.732.587  
 
