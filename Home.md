@@ -76,7 +76,7 @@ Cada caso de prueba incluye, como mínimo:
 
 **Planilla:**
 
-[[Planilla de Test Cases](https://docs.google.com/document/d/1BHjEuwAFs24wKQF4lz61OhcaPV-uUXl09TEA9_wNWDg/edit?tab=t.0#heading=h.ght8zbqxr0rr)](https://docs.google.com/document/d/1BHjEuwAFs24wKQF4lz61OhcaPV-uUXl09TEA9_wNWDg/edit?tab=t.0#heading=h.ght8zbqxr0rr)
+[Planilla de Test Cases](https://docs.google.com/spreadsheets/d/1DYcZmnM1L6yLHC9BMXF04XZMH29geTyY4OUge9QKsR8/edit?gid=2079810040#gid=2079810040)
 
 > **Nota:** las referencias `tk017`, `tk022`, `tk023` y `tk028` corresponden a tareas del Sprint y no deben utilizarse como sustituto del identificador de una Historia de Usuario. La columna **Historia de Usuario** deberá completarse según la relación definida en el Sprint Backlog.
 
