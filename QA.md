@@ -61,7 +61,7 @@ Mapeo de los casos de prueba diseñados respecto a las Historias de Usuario del 
 | ID Bug | Título del Defecto | TC Origen | US Asociada | Severidad / Prioridad | Reportado por | Issue GitHub | Evidencia |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **BUG-01** | Falta mensaje de error en UI ante registro con email duplicado | TC-02 | Épica I - US-01 | Media / Alta | Francisco Toro Goitea | [BUG Issue](https://github.com/orgs/ISPC-ProCoders-2026/projects/2/views/1?pane=issue&itemId=249641680&issue=ISPC-ProCoders-2026%7CPintaEbook%7C97) | [Ver Video](https://drive.google.com/file/d/1lV2t9MeHGEAAEe7OeZvMXkwd1J_32SqK/view?usp=sharing) |
-| BUG-02 | Campo “Confirmar contraseña” no contemplado por el backend durante el registro | TC-02 | Épica I - US-01 | Alta | Nahuel Argandoña |[BUG Issue](https://github.com/orgs/ISPC-ProCoders-2026/projects/2/views/1?pane=issue&itemId=248134580&issue=ISPC-ProCoders-2026%7CPintaEbook%7C89)/[BUG docx](https://docs.google.com/document/d/1_5dX2RFrALtXEhzwp8Ij24hhVlmQ7IO9q4xIKqg78pM/edit?tab=t.orqxob70r8y7#heading=h.jlr9vy69cavh) | [Ver foto](https://ibb.co/jvYnsm6z) |
+| BUG-02 | Campo “Confirmar contraseña” no contemplado por el backend durante el registro | TC-01 | Épica I - US-01 | Alta | Nahuel Argandoña |[BUG Issue](https://github.com/orgs/ISPC-ProCoders-2026/projects/2/views/1?pane=issue&itemId=248134580&issue=ISPC-ProCoders-2026%7CPintaEbook%7C89)/[BUG docx](https://docs.google.com/document/d/1_5dX2RFrALtXEhzwp8Ij24hhVlmQ7IO9q4xIKqg78pM/edit?tab=t.orqxob70r8y7#heading=h.jlr9vy69cavh) | [Ver foto](https://ibb.co/jvYnsm6z) |
 
 
 
