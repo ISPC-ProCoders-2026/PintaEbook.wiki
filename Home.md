@@ -8,7 +8,7 @@
 ### Integrantes del Equipo
 | Nombre y Apellido | DNI | Rol Principal |
 | :--- | :--- | :--- |
-| Francisco Toro Goitea | [DNI] | QA Tester / Full Stack Developer |
+| Francisco Toro Goitea | 41.117.371 | QA Tester / Full Stack Developer |
 | Nahuel [Apellido] | [DNI] | QA Tester / Full Stack Developer |
 | Daniel Páez | [DNI] | QA Tester / Full Stack Developer |
 | Juan Veco | [DNI] | QA Tester / Full Stack Developer |
@@ -60,7 +60,7 @@ Mapeo de los casos de prueba diseñados respecto a las Historias de Usuario del 
 
 | ID Bug | Título del Defecto | TC Origen | US Asociada | Severidad / Prioridad | Reportado por | Issue GitHub | Evidencia |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **BUG-01** | Falta mensaje de error en UI ante registro con email duplicado | TC-02 | Épica I - US-01 | Media / Alta | Francisco Toro Goitea | [#Número_Issue_Bug](URL_ISSUE_BUG) | [Ver Video](https://drive.google.com/file/d/1lV2t9MeHGEAAEe7OeZvMXkwd1J_32SqK/view?usp=sharing) |
+| **BUG-01** | Falta mensaje de error en UI ante registro con email duplicado | TC-02 | Épica I - US-01 | Media / Alta | Francisco Toro Goitea | [BUG Issue](https://github.com/orgs/ISPC-ProCoders-2026/projects/2/views/1?pane=issue&itemId=249641680&issue=ISPC-ProCoders-2026%7CPintaEbook%7C97) | [Ver Video](https://drive.google.com/file/d/1lV2t9MeHGEAAEe7OeZvMXkwd1J_32SqK/view?usp=sharing) |
 
 
 ## 5. Estado del Tablero Kanban (Sprint 3)
