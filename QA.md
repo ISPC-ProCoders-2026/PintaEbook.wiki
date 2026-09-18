@@ -46,7 +46,7 @@ Mapeo de los casos de prueba diseñados respecto a las Historias de Usuario del 
 
 | ID | Título del Caso | Responsable | Fecha Ejec. | Resultado | Issue GitHub | Evidencia |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **TC-01** | Registro exitoso de un nuevo usuario | Nahuel | 14/09/2026 | FAIL | [#Issue](URL_ISSUE) | Pendiente |
+| **TC-01** | Registro exitoso de un nuevo usuario | Nahuel | 14/09/2026 | FAIL | [#Issue](https://github.com/orgs/ISPC-ProCoders-2026/projects/2/views/1?pane=issue&itemId=248134580&issue=ISPC-ProCoders-2026%7CPintaEbook%7C89) | [Issue](https://ibb.co/jvYnsm6z) | [Ver foto] |
 | **TC-02** | Registro con email ya existente | Francisco | 17/09/2026 | FAIL | [Issue](https://github.com/orgs/ISPC-ProCoders-2026/projects/2/views/1?pane=issue&itemId=248136093&issue=ISPC-ProCoders-2026%7CPintaEbook%7C90) | [Ver Video](https://drive.google.com/file/d/1lV2t9MeHGEAAEe7OeZvMXkwd1J_32SqK/view?usp=sharing) |
 | **TC-03** | Registro con contraseña insegura | Daniel Páez | - | PASS | [#Issue](URL_ISSUE) | Pendiente |
 | **TC-04** | Inicio de sesión exitoso | Juan Veco | 14/09/2026 | PASS | [#Issue](URL_ISSUE) | Pendiente |
