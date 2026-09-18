@@ -10,7 +10,7 @@
 | :--- | :--- | :--- |
 | Francisco Toro Goitea | 41.117.371 | QA Tester / Full Stack Developer |
 | Nahuel [Apellido] | [DNI] | QA Tester / Full Stack Developer |
-| Daniel Páez | [DNI] | QA Tester / Full Stack Developer |
+| Daniel Páez | 44.672.021] | QA Tester / Full Stack Developer |
 | Juan Veco | [DNI] | QA Tester / Full Stack Developer |
 | Juan Gioda | [DNI] | QA Tester / Full Stack Developer |
 
