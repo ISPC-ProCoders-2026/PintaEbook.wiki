@@ -9,7 +9,7 @@
 | Nombre y Apellido | DNI | Rol Principal |
 | :--- | :--- | :--- |
 | Francisco Toro Goitea | 41.117.371 | QA Tester / Full Stack Developer |
-| Nahuel [Apellido] | [37.732.587] | QA Tester / Full Stack Developer |
+| Nahuel [Apellido] | 37.732.587 | QA Tester / Full Stack Developer |
 | Daniel Páez | 44.672.021 | QA Tester / Full Stack Developer |
 | Juan Veco | [DNI] | QA Tester / Full Stack Developer |
 | Juan Gioda | [DNI] | QA Tester / Full Stack Developer |
