@@ -66,4 +66,4 @@ Mapeo de los casos de prueba diseñados respecto a las Historias de Usuario del 
 ## 5. Estado del Tablero Kanban (Sprint 3)
 El flujo de calidad se gestiona activamente en el tablero Kanban del repositorio:
 * Las tareas de diseño y ejecución de pruebas están vinculadas al Milestone `Sprint 3`.
-* Los defectos reportados se incorporan inicialmente a la columna `To Do` para su posterior asignación, corrección en `In Progress`, revalidación en `Testing (QA)` y cierre definitivo en `Done`[cite: 1].
+* Los defectos reportados se incorporan inicialmente a la columna `To Do` para su posterior asignación, corrección en `In Progress`, revalidación en `Testing (QA)` y cierre definitivo en `Done`.
