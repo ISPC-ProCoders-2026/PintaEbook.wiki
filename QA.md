@@ -22,7 +22,7 @@ A continuación se centralizan los enlaces a los documentos de testing y gestió
 * **Plan de Pruebas:** [Enlace a Plan de Pruebas (Google Docs / PDF)](https://docs.google.com/document/d/1XKqpEcuNcqT6d_vFzFKwVyr9OP6Cx6xs/)
 * **Planilla de Casos de Prueba:** [Enlace a Matriz de Test Cases (Google Sheets)](https://docs.google.com/spreadsheets/d/1DYcZmnM1L6yLHC9BMXF04XZMH29geTyY4OUge9QKsR8/edit?gid=2079810040#gid=2079810040)
 * **Repositorio / Tablero Kanban:** [Enlace a GitHub Projects - Tablero Sprint 3](https://github.com/orgs/ISPC-ProCoders-2026/projects/2)
-
+* **Bug / Template:** [Enlace docx ](https://docs.google.com/document/d/1_5dX2RFrALtXEhzwp8Ij24hhVlmQ7IO9q4xIKqg78pM/edit?tab=t.13hx4g9n7i1w)
 ---
 
 ## 2. Trazabilidad: Historias de Usuario vs. Casos de Prueba
