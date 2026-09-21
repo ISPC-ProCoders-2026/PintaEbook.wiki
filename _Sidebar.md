@@ -1,3 +1,0 @@
-##  📚Wiki del Proyecto
-- [[Home]]
-
