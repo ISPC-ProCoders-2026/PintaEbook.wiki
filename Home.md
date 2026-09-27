@@ -8,7 +8,7 @@ Links útiles:
 #### Requerimientos (F y NF): https://docs.google.com/document/d/1MN5fxvDLdZQIeO_tsWWEj7nh2K_vjtoHGDQMJkSl6TY/edit?tab=t.0
 
 
-## 🏠 Inicio
+##  Inicio
 
 **PintaEbook** es una aplicación Full Stack desarrollada para el módulo FullStack II del ISPC. 
 Su objetivo es permitir que un usuario pueda pasar de una idea o contenido inicial a un e-book estructurado y exportable, utilizando un editor visual y herramientas de Inteligencia Artificial.
@@ -17,26 +17,26 @@ Su objetivo es permitir que un usuario pueda pasar de una idea o contenido inici
 
 | Sección | Descripción |
 | :--- | :--- |
-| 📋 Proyecto | Problema, objetivos y alcance |
-| 🏗️ Arquitectura | Arquitectura general del sistema |
-| 🎨 Frontend | Angular, componentes y estructura |
-| ⚙️ Backend | Django, DRF y lógica de negocio |
-| 🗄️ Base de Datos | PostgreSQL + MongoDB |
-| ✍️ Editor | Editor visual de e-books |
-| 🤖 Inteligencia Artificial | Generación asistida |
-| 💳 Créditos y Pagos | Sistema transaccional |
-| 🔐 Autenticación | Login, OAuth y permisos |
-| 🐳 Docker | Infraestructura y ejecución |
-| 🌐 API | Endpoints y comunicación |
-| 🎨 UX/UI | Diseño y sistema visual |
-| 🧪 Testing | Pruebas y calidad |
-| 🚨 Riesgos | Riesgos y contingencias |
-| 🔀 Git | Flujo de trabajo |
-| 📅 Sprints | Planificación del desarrollo |
+|  Proyecto | Problema, objetivos y alcance |
+|  Arquitectura | Arquitectura general del sistema |
+|  Frontend | Angular, componentes y estructura |
+|  Backend | Django, DRF y lógica de negocio |
+|  Base de Datos | PostgreSQL + MongoDB |
+|  Editor | Editor visual de e-books |
+|  Inteligencia Artificial | Generación asistida |
+|  Créditos y Pagos | Sistema transaccional |
+|  Autenticación | Login, OAuth y permisos |
+|  Docker | Infraestructura y ejecución |
+|  API | Endpoints y comunicación |
+|  UX/UI | Diseño y sistema visual |
+|  Testing | Pruebas y calidad |
+|  Riesgos | Riesgos y contingencias |
+|  Git | Flujo de trabajo |
+|  Sprints | Planificación del desarrollo |
 
 ---
 
-## 🎯 ¿Qué es PintaEbook?
+##  ¿Qué es PintaEbook?
 
 ```mermaid
 mindmap
@@ -65,7 +65,7 @@ mindmap
       Email
 ```
 
-## 👤 Usuario
+##  Usuario
 
 El flujo principal de un usuario es:
 
@@ -88,7 +88,7 @@ flowchart LR
 
 ---
 
-## 🏗️ Arquitectura
+##  Arquitectura
 
 ```mermaid
 flowchart TB
@@ -132,7 +132,7 @@ flowchart TB
 
 ---
 
-## 🧩 Módulos principales
+##  Módulos principales
 
 ```mermaid
 flowchart LR
@@ -155,7 +155,7 @@ flowchart LR
 
 ---
 
-## ✍️ Editor
+##  Editor
 
 El editor es el núcleo de PintaEbook.
 
@@ -166,14 +166,14 @@ El editor es el núcleo de PintaEbook.
 │              │                               │
 │  Estructura  │         Documento             │
 │              │                               │
-│  📕 Portada  │   Título                      │
-│  📑 Índice   │                               │
-│  📖 Prólogo  │   Contenido del capítulo...   │
-│  📚 Capítulos│                               │
-│  ⚖ Legal     │                               │
+│    Portada   │   Título                      │
+│    Índice    │                               │
+│    Prólogo   │   Contenido del capítulo...   │
+│    Capítulos │                               │
+│    Legal     │                               │
 │              │                               │
 ├──────────────┴───────────────────────────────┤
-│                    🤖 Chat IA                │
+│                     Chat IA                  │
 └──────────────────────────────────────────────┘
 ```
 
@@ -187,7 +187,7 @@ El usuario puede:
 
 ---
 
-## 🤖 Inteligencia Artificial
+##  Inteligencia Artificial
 
 ```mermaid
 sequenceDiagram
@@ -215,7 +215,7 @@ sequenceDiagram
 
 ---
 
-## 💳 Sistema de créditos
+##  Sistema de créditos
 
 Los créditos funcionan como mecanismo de control del consumo de IA.
 
@@ -235,7 +235,7 @@ flowchart LR
 
 ---
 
-## 🔐 Autenticación
+##  Autenticación
 
 ```mermaid
 flowchart LR
@@ -262,7 +262,7 @@ El sistema contempla:
 
 ---
 
-## 🗄️ Persistencia
+##  Persistencia
 
 PintaEbook utiliza un modelo híbrido:
 
@@ -289,7 +289,7 @@ flowchart LR
 
 ---
 
-## 🐳 Infraestructura
+##  Infraestructura
 
 ```mermaid
 flowchart TB
@@ -312,7 +312,7 @@ docker compose up
 
 ---
 
-## 🔀 Git
+##  Git
 
 Flujo general:
 
@@ -349,7 +349,7 @@ develop
 
 ---
 
-## 📅 Desarrollo
+##  Desarrollo
 
 El proyecto utiliza un enfoque iterativo basado en Scrum.
 
@@ -364,7 +364,7 @@ El proyecto utiliza un enfoque iterativo basado en Scrum.
 
 ---
 
-## 🎨 Sistema visual
+##  Sistema visual
 
 PintaEbook utiliza una estética editorial, literaria y profesional.
 
@@ -387,7 +387,7 @@ PintaEbook utiliza una estética editorial, literaria y profesional.
 
 ---
 
-## 📋 Requisitos principales
+##  Requisitos principales
 
 **Backend**
 * Django.
@@ -422,7 +422,7 @@ PintaEbook utiliza una estética editorial, literaria y profesional.
 
 ---
 
-## 🚨 Riesgos principales
+##  Riesgos principales
 
 | Riesgo | Probabilidad | Impacto |
 | :--- | :--- | :--- |
@@ -437,48 +437,47 @@ PintaEbook utiliza una estética editorial, literaria y profesional.
 
 ---
 
-## 👥 Equipo
+##  Equipo
 
 | Integrante | Área principal |
 | :--- | :--- |
 | **Juan Pablo Sánchez Brandán** | Scrum Master / Frontend / UX |
-| **Nahuel Argandoña** | Frontend / UX |
+| **Nahuel Argandoña** | Frontend / UX / Backend / DevOps|
 | **Juan Ignacio Gioda** | Frontend / UX |
 | **Francisco Toro** | Backend / DevOps |
 | **Daniel Paez** | Backend / DevOps |
-| **Cristian Vargas** | Backend / DevOps |
 
 **Product Owners:** Laura Anahí Zavia, Ramiro Ceballes y Florencia García.
 
 ---
 
-## 📚 Documentación
+##  Documentación
 
 ```text
 PintaEbook Wiki
 │
-├── 🏠 Home
-├── 📋 Proyecto
-├── 🏗️ Arquitectura
-├── 🎨 Frontend
-├── ⚙️ Backend
-├── 🗄️ Base de Datos
-├── 🌐 API
-├── ✍️ Editor
-├── 🤖 Inteligencia Artificial
-├── 💳 Créditos y Pagos
-├── 🔐 Autenticación
-├── 🐳 Docker
-├── 🎨 UX/UI
-├── 🧪 Testing
-├── 🚨 Riesgos
-├── 🔀 Git
-└── 📅 Sprints
+├──  Home
+├──  Proyecto
+├──  Arquitectura
+├──  Frontend
+├──  Backend
+├──  Base de Datos
+├──  API
+├──  Editor
+├──  Inteligencia Artificial
+├──  Créditos y Pagos
+├──  Autenticación
+├──  Docker
+├──  UX/UI
+├──  Testing
+├──  Riesgos
+├──  Git
+└──  Sprints
 ```
 
 ---
 
-## 📌 Estado
+##  Estado
 
 * **Proyecto:** PintaEbook
 * **Tipo:** Aplicación web Full Stack
