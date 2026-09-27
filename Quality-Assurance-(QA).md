@@ -1,5 +1,3 @@
-# Quality Assurance (QA)
-
 Esta sección reúne la documentación y recursos relacionados con las actividades de testing del proyecto **PintaEbook**.
 
 El objetivo es centralizar los casos de prueba, evidencias, trazabilidad y seguimiento de defectos, manteniendo el detalle completo en los documentos correspondientes.
