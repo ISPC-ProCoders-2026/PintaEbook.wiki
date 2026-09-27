@@ -4,6 +4,20 @@ El objetivo es centralizar los casos de prueba, evidencias, trazabilidad y segui
 
 ---
 
+PintaEbook es una plataforma web para la creación, edición y exportación de e-books con asistencia de Inteligencia Artificial.
+
+Integrantes
+- Daniel Nicolás Paez
+- Juan Pablo Sánchez Brandán
+- Juan Ignacio Gioda
+- Francisco Toro
+- Nahuel Argandoña
+
+Institución: Instituto Superior Politécnico Córdoba (ISPC)
+Carrera: Tecnicatura Superior en Desarrollo de Software
+
+---
+
 ## Plan de Pruebas de Pinta E Book
 
 Documento principal que define la estrategia, alcance, recursos, responsabilidades y planificación de las pruebas.
