@@ -4,15 +4,15 @@ El objetivo es centralizar los casos de prueba, evidencias, trazabilidad y segui
 
 ---
 
-## Plan de Pruebas
+## Plan de Pruebas de Pinta E Book
 
 Documento principal que define la estrategia, alcance, recursos, responsabilidades y planificación de las pruebas.
 
-[[Plan de Pruebas de Software](https://chatgpt.com/c/PENDIENTE_LINK)](PENDIENTE_LINK)
+[[Plan de Pruebas de Software](https://docs.google.com/document/d/1XKqpEcuNcqT6d_vFzFKwVyr9OP6Cx6xs/edit)]
 
 ---
 
-## Casos de Prueba
+## Casos de Prueba de Pinta E Book
 
 Registro de los casos utilizados para verificar las funcionalidades del sistema.
 
@@ -26,7 +26,11 @@ Incluye:
 * Resultado obtenido.
 * Estado.
 
-[[Casos de Prueba](https://chatgpt.com/c/PENDIENTE_LINK)](PENDIENTE_LINK)
+[[Casos de Prueba Login - Registro](https://docs.google.com/spreadsheets/d/1DYcZmnM1L6yLHC9BMXF04XZMH29geTyY4OUge9QKsR8/edit?gid=2079810040#gid=2079810040)]
+
+[[Casos de Prueba Ebook](https://docs.google.com/spreadsheets/d/1DYcZmnM1L6yLHC9BMXF04XZMH29geTyY4OUge9QKsR8/edit?gid=1480429858#gid=1480429858)]
+
+[[Casos de Prueba Arca](https://docs.google.com/spreadsheets/d/1DYcZmnM1L6yLHC9BMXF04XZMH29geTyY4OUge9QKsR8/edit?gid=893679884#gid=893679884)]
 
 ---
 
@@ -34,7 +38,7 @@ Incluye:
 
 Relaciona las historias de usuario con sus criterios de aceptación y casos de prueba, permitiendo realizar el seguimiento de la cobertura de testing.
 
-[[Matriz de Trazabilidad](https://chatgpt.com/c/PENDIENTE_LINK)](PENDIENTE_LINK)
+[[Matriz de Trazabilidad](https://docs.google.com/spreadsheets/d/1DYcZmnM1L6yLHC9BMXF04XZMH29geTyY4OUge9QKsR8/edit?gid=644635391#gid=644635391)]
 
 ---
 
@@ -44,7 +48,7 @@ Registro de las evidencias obtenidas durante la ejecución de los casos de prueb
 
 Incluye capturas, resultados de requests, consola y demás evidencias necesarias para respaldar los resultados.
 
-[[Evidencias de Testing](https://chatgpt.com/c/PENDIENTE_LINK)](PENDIENTE_LINK)
+[[Evidencias de Testing Issues](https://github.com/ISPC-ProCoders-2026/PintaEbook/issues?q=TC)]
 
 ---
 
@@ -54,9 +58,9 @@ Registro y seguimiento de los defectos encontrados durante las pruebas.
 
 Cada incidencia se relacionará con su correspondiente caso de prueba e historia de usuario.
 
-[[Issues de Bugs](https://chatgpt.com/c/PENDIENTE_LINK)](PENDIENTE_LINK)
+[[Docx de Bugs](https://docs.google.com/document/d/1_5dX2RFrALtXEhzwp8Ij24hhVlmQ7IO9q4xIKqg78pM/edit?tab=t.orqxob70r8y7#heading=h.jlr9vy69cavh)]
 
-> Esta sección se completará una vez creadas y organizadas las Issues correspondientes.
+[[Issues de Bugs](https://github.com/ISPC-ProCoders-2026/PintaEbook/issues?q=BUG)]
 
 ---
 
@@ -64,7 +68,7 @@ Cada incidencia se relacionará con su correspondiente caso de prueba e historia
 
 Registro de las pruebas de regresión ejecutadas luego de modificaciones o correcciones sobre funcionalidades existentes.
 
-[[Pruebas de Regresión](https://chatgpt.com/c/PENDIENTE_LINK)](PENDIENTE_LINK)
+[[Pruebas de Regresión]()](PENDIENTE_LINK)
 
 ---
 
@@ -81,17 +85,18 @@ Herramientas utilizadas durante las actividades de QA:
 
 ## Documentación relacionada
 
-* [[Product Backlog](https://chatgpt.com/c/PENDIENTE_LINK)](PENDIENTE_LINK)
-* [[Sprint Backlog](https://chatgpt.com/c/PENDIENTE_LINK)](PENDIENTE_LINK)
-* [[Definition of Done](https://chatgpt.com/c/PENDIENTE_LINK)](PENDIENTE_LINK)
-* [[Diagrama de Gantt](https://chatgpt.com/c/PENDIENTE_LINK)](PENDIENTE_LINK)
+* [[Product Backlog](https://docs.google.com/spreadsheets/d/1DYcZmnM1L6yLHC9BMXF04XZMH29geTyY4OUge9QKsR8/edit?gid=1640386554#gid=1640386554)]
+* [[Sprint Backlog 0](https://docs.google.com/spreadsheets/d/1DYcZmnM1L6yLHC9BMXF04XZMH29geTyY4OUge9QKsR8/edit?gid=688929425#gid=688929425)]
+* [[Sprint Backlog 1](https://docs.google.com/spreadsheets/d/1DYcZmnM1L6yLHC9BMXF04XZMH29geTyY4OUge9QKsR8/edit?gid=2019246719#gid=2019246719)]
+* [[Sprint Backlog 2](https://docs.google.com/spreadsheets/d/1DYcZmnM1L6yLHC9BMXF04XZMH29geTyY4OUge9QKsR8/edit?gid=2065075017#gid=2065075017)]
+* [[Sprint Backlog 3](https://docs.google.com/spreadsheets/d/1DYcZmnM1L6yLHC9BMXF04XZMH29geTyY4OUge9QKsR8/edit?gid=1338541357#gid=1338541357)]
+* [[Sprint Backlog 4](https://docs.google.com/spreadsheets/d/1DYcZmnM1L6yLHC9BMXF04XZMH29geTyY4OUge9QKsR8/edit?gid=1014972986#gid=1014972986)]
+* [[Definition of Done](https://docs.google.com/document/d/1WLDz_P2ryC8RgAEZCLV6uS0fj_w7Bmos0f0_tfqgr-Q/edit?tab=t.0)]
+* [[Definition of Ready (DoR)](https://docs.google.com/document/d/19sfc_hvfKL5STJ8PMU8wvla0pGHS5jZdteiiXvj6GHU/edit?tab=t.0#heading=h.wejzm9grabrl)]
+* [[Diagrama de Gantt](https://docs.google.com/spreadsheets/d/1DYcZmnM1L6yLHC9BMXF04XZMH29geTyY4OUge9QKsR8/edit?gid=2100571256#gid=2100571256)]
 * [[Repositorio Frontend](https://github.com/ISPC-ProCoders-2026/PintaEbook)](https://github.com/ISPC-ProCoders-2026/PintaEbook)
 * [[Repositorio Backend](https://github.com/ISPC-ProCoders-2026/Pintaebook_backend)](https://github.com/ISPC-ProCoders-2026/Pintaebook_backend)
 
 ---
-
-## Documentación del proyecto
-
-La información detallada sobre estrategia, alcance, criterios de aceptación, recursos, riesgos, responsabilidades y planificación se encuentra en el **Plan de Pruebas de Software**.
 
 Esta Wiki funciona como punto de acceso a la documentación de QA y no reemplaza los documentos formales del proyecto.
