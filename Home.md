@@ -32,8 +32,8 @@ Carrera: Tecnicatura Superior en Desarrollo de Software
 * [[Definition of Done](https://docs.google.com/document/d/1WLDz_P2ryC8RgAEZCLV6uS0fj_w7Bmos0f0_tfqgr-Q/edit?tab=t.0)]
 * [[Definition of Ready (DoR)](https://docs.google.com/document/d/19sfc_hvfKL5STJ8PMU8wvla0pGHS5jZdteiiXvj6GHU/edit?tab=t.0#heading=h.wejzm9grabrl)]
 * [[Diagrama de Gantt](https://docs.google.com/spreadsheets/d/1DYcZmnM1L6yLHC9BMXF04XZMH29geTyY4OUge9QKsR8/edit?gid=2100571256#gid=2100571256)]
-* [[Repositorio Frontend](https://github.com/ISPC-ProCoders-2026/PintaEbook)](https://github.com/ISPC-ProCoders-2026/PintaEbook)
-* [[Repositorio Backend](https://github.com/ISPC-ProCoders-2026/Pintaebook_backend)](https://github.com/ISPC-ProCoders-2026/Pintaebook_backend)
+* [[Repositorio Frontend](https://github.com/ISPC-ProCoders-2026/PintaEbook)]
+* [[Repositorio Backend](https://github.com/ISPC-ProCoders-2026/Pintaebook_backend)]
 
 ##  Navegación
 
