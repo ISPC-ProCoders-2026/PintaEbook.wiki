@@ -1,17 +1,39 @@
-# PintaEbook
-
-Plataforma web para crear, editar y exportar e-books con asistencia de Inteligencia Artificial.
-
-Links útiles: 
-#### ABP: https://docs.google.com/document/d/1pwdwjVENLk1Z_vvjhufJ5iWyAJZ3Y5cqFNUZpALir3M/edit?tab=t.0
-#### Interfaz de Usuario (Figma): https://www.figma.com/design/0xaNjbmkFBdcZ3I66gKNES/Interfaz-de-Usuario?node-id=222-3&p=f&t=002uyv4wBWnTjXbz-0
-#### Requerimientos (F y NF): https://docs.google.com/document/d/1MN5fxvDLdZQIeO_tsWWEj7nh2K_vjtoHGDQMJkSl6TY/edit?tab=t.0
-
-
 ##  Inicio
 
 **PintaEbook** es una aplicación Full Stack desarrollada para el módulo FullStack II del ISPC. 
 Su objetivo es permitir que un usuario pueda pasar de una idea o contenido inicial a un e-book estructurado y exportable, utilizando un editor visual y herramientas de Inteligencia Artificial.
+
+##  Equipo
+
+| Integrante | Área principal |
+| :--- | :--- |
+| **Juan Pablo Sánchez Brandán** | Scrum Master / Frontend / UX |
+| **Nahuel Argandoña** | Frontend / UX / Backend / DevOps|
+| **Juan Ignacio Gioda** | Frontend / UX |
+| **Francisco Toro** | Backend / DevOps |
+| **Daniel Paez** | Backend / DevOps |
+
+**Product Owners:** Laura Anahí Zavia, Ramiro Ceballes y Florencia García.
+
+Institución: Instituto Superior Politécnico Córdoba (ISPC)
+Carrera: Tecnicatura Superior en Desarrollo de Software
+
+## Documentación relacionada
+ 
+* [[Docx ABP PintaEbook)](https://docs.google.com/document/d/1pwdwjVENLk1Z_vvjhufJ5iWyAJZ3Y5cqFNUZpALir3M/edit?tab=t.0)]
+* [[Interfaz de Usuario (Figma))](https://www.figma.com/design/0xaNjbmkFBdcZ3I66gKNES/Interfaz-de-Usuario?node-id=222-3&p=f&t=002uyv4wBWnTjXbz-0)]
+* [[Requerimientos (F y NF)](https://docs.google.com/document/d/1MN5fxvDLdZQIeO_tsWWEj7nh2K_vjtoHGDQMJkSl6TY/edit?tab=t.0)]
+* [[Product Backlog](https://docs.google.com/spreadsheets/d/1DYcZmnM1L6yLHC9BMXF04XZMH29geTyY4OUge9QKsR8/edit?gid=1640386554#gid=1640386554)]
+* [[Sprint Backlog 0](https://docs.google.com/spreadsheets/d/1DYcZmnM1L6yLHC9BMXF04XZMH29geTyY4OUge9QKsR8/edit?gid=688929425#gid=688929425)]
+* [[Sprint Backlog 1](https://docs.google.com/spreadsheets/d/1DYcZmnM1L6yLHC9BMXF04XZMH29geTyY4OUge9QKsR8/edit?gid=2019246719#gid=2019246719)]
+* [[Sprint Backlog 2](https://docs.google.com/spreadsheets/d/1DYcZmnM1L6yLHC9BMXF04XZMH29geTyY4OUge9QKsR8/edit?gid=2065075017#gid=2065075017)]
+* [[Sprint Backlog 3](https://docs.google.com/spreadsheets/d/1DYcZmnM1L6yLHC9BMXF04XZMH29geTyY4OUge9QKsR8/edit?gid=1338541357#gid=1338541357)]
+* [[Sprint Backlog 4](https://docs.google.com/spreadsheets/d/1DYcZmnM1L6yLHC9BMXF04XZMH29geTyY4OUge9QKsR8/edit?gid=1014972986#gid=1014972986)]
+* [[Definition of Done](https://docs.google.com/document/d/1WLDz_P2ryC8RgAEZCLV6uS0fj_w7Bmos0f0_tfqgr-Q/edit?tab=t.0)]
+* [[Definition of Ready (DoR)](https://docs.google.com/document/d/19sfc_hvfKL5STJ8PMU8wvla0pGHS5jZdteiiXvj6GHU/edit?tab=t.0#heading=h.wejzm9grabrl)]
+* [[Diagrama de Gantt](https://docs.google.com/spreadsheets/d/1DYcZmnM1L6yLHC9BMXF04XZMH29geTyY4OUge9QKsR8/edit?gid=2100571256#gid=2100571256)]
+* [[Repositorio Frontend](https://github.com/ISPC-ProCoders-2026/PintaEbook)](https://github.com/ISPC-ProCoders-2026/PintaEbook)
+* [[Repositorio Backend](https://github.com/ISPC-ProCoders-2026/Pintaebook_backend)](https://github.com/ISPC-ProCoders-2026/Pintaebook_backend)
 
 ##  Navegación
 
@@ -437,20 +459,6 @@ PintaEbook utiliza una estética editorial, literaria y profesional.
 
 ---
 
-##  Equipo
-
-| Integrante | Área principal |
-| :--- | :--- |
-| **Juan Pablo Sánchez Brandán** | Scrum Master / Frontend / UX |
-| **Nahuel Argandoña** | Frontend / UX / Backend / DevOps|
-| **Juan Ignacio Gioda** | Frontend / UX |
-| **Francisco Toro** | Backend / DevOps |
-| **Daniel Paez** | Backend / DevOps |
-
-**Product Owners:** Laura Anahí Zavia, Ramiro Ceballes y Florencia García.
-
----
-
 ##  Documentación
 
 ```text
@@ -491,3 +499,5 @@ PintaEbook Wiki
 
 > **Principio del proyecto**
 > Crear, organizar, editar y exportar un e-book desde un único entorno, utilizando Inteligencia Artificial como herramienta de asistencia.
+
+Esta Wiki funciona como punto de acceso a la documentación de y no reemplaza los documentos formales del proyecto.
