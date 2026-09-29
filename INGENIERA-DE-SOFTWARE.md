@@ -18,11 +18,11 @@ Este documento reúne los enlaces necesarios para completar la **Evidencia 5 de 
 
 ### Links
 
-* [[ABP - Gestión y Configuración PintaEbook](https://docs.google.com/document/d/1BF_JlGPoG-qww_ZAvi_Hhb7RkEfvPQtx/edit)](https://docs.google.com/document/d/1BF_JlGPoG-qww_ZAvi_Hhb7RkEfvPQtx/edit)
-* [[Evidencia 5 - Ingeniería de Software - Anexo ABP](https://docs.google.com/document/d/1BWFUKYUc9hmmzGgTosWWt6wPMeWJIw8GxwHR_QD0rcU/edit?tab=t.0)](https://docs.google.com/document/d/1BWFUKYUc9hmmzGgTosWWt6wPMeWJIw8GxwHR_QD0rcU/edit?tab=t.0)
-* [[Repositorio Backend - Commits](https://github.com/ISPC-ProCoders-2026/Pintaebook_backend/commits/develop)](https://github.com/ISPC-ProCoders-2026/Pintaebook_backend/commits/develop)
-* [[Repositorio Frontend - Commits](https://github.com/ISPC-ProCoders-2026/PintaEbook/commits/developer)](https://github.com/ISPC-ProCoders-2026/PintaEbook/commits/developer)
-* [[Repositorio Backend - developer](https://github.com/ISPC-ProCoders-2026/Pintaebook_backend/tree/develop)](https://github.com/ISPC-ProCoders-2026/Pintaebook_backend/tree/develop)
-* [[Repositorio Frontend - develop](https://github.com/ISPC-ProCoders-2026/PintaEbook/tree/developer)](https://github.com/ISPC-ProCoders-2026/PintaEbook/tree/developer)
+* [ABP - Gestión y Configuración PintaEbook](https://docs.google.com/document/d/1BF_JlGPoG-qww_ZAvi_Hhb7RkEfvPQtx/edit)
+* [Evidencia 5 - Ingeniería de Software - Anexo ABP](https://docs.google.com/document/d/1BWFUKYUc9hmmzGgTosWWt6wPMeWJIw8GxwHR_QD0rcU/edit?tab=t.0)
+* [Repositorio Backend - Commits](https://github.com/ISPC-ProCoders-2026/Pintaebook_backend/commits/develop)
+* [Repositorio Frontend - Commits](https://github.com/ISPC-ProCoders-2026/PintaEbook/commits/developer)
+* [Repositorio Backend - developer](https://github.com/ISPC-ProCoders-2026/Pintaebook_backend/tree/develop)
+* [Repositorio Frontend - develop](https://github.com/ISPC-ProCoders-2026/PintaEbook/tree/developer)
 
 
