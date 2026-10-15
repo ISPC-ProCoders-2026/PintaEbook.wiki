@@ -44,7 +44,9 @@ Incluye:
 
 [[Casos de Prueba Ebook](https://docs.google.com/spreadsheets/d/1DYcZmnM1L6yLHC9BMXF04XZMH29geTyY4OUge9QKsR8/edit?gid=1480429858#gid=1480429858)]
 
-[[Casos de Prueba Arca](https://docs.google.com/spreadsheets/d/1DYcZmnM1L6yLHC9BMXF04XZMH29geTyY4OUge9QKsR8/edit?gid=893679884#gid=893679884)]
+[[Casos de Prueba MERCADOPAGO](https://docs.google.com/spreadsheets/d/1DYcZmnM1L6yLHC9BMXF04XZMH29geTyY4OUge9QKsR8/edit?gid=893679884#gid=893679884)]
+
+[[Casos de Prueba ACCESIBILIDAD](https://docs.google.com/spreadsheets/d/1DYcZmnM1L6yLHC9BMXF04XZMH29geTyY4OUge9QKsR8/edit?gid=712822369#gid=712822369)]
 
 ---
 
