@@ -111,7 +111,7 @@ Ejecución de la colección de Postman con Newman sobre la API de PintaEbook, pr
 
 [[Guía de ejecución de las pruebas de API](https://github.com/ISPC-ProCoders-2026/Pintaebook_backend/blob/develop/documentacion-guia/workflow_pruebas_api_postman_newman.md)]
 
-[[Issues de pruebas de API](https://github.com/ISPC-ProCoders-2026/PintaEbook/issues?q=label%3AAPI)]
+[[Issues de pruebas de API](https://github.com/ISPC-ProCoders-2026/PintaEbook/issues?q=label%3A%22API+Testing%22)]
 
 
 ---
