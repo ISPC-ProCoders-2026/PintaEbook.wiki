@@ -76,7 +76,7 @@ Cada incidencia se relacionará con su correspondiente caso de prueba e historia
 
 [[Docx de Bugs](https://docs.google.com/document/d/1_5dX2RFrALtXEhzwp8Ij24hhVlmQ7IO9q4xIKqg78pM/edit?tab=t.orqxob70r8y7#heading=h.jlr9vy69cavh)]
 
-[[Issues de Bugs](https://github.com/ISPC-ProCoders-2026/PintaEbook/issues?q=BUG)]
+[[Issues de Bugs](https://github.com/ISPC-ProCoders-2026/PintaEbook/issues?q=label%3Abug)]
 
 ---
 
@@ -84,7 +84,7 @@ Cada incidencia se relacionará con su correspondiente caso de prueba e historia
 
 Registro de las pruebas de regresión ejecutadas luego de modificaciones o correcciones sobre funcionalidades existentes.
 
-[[Pruebas de Regresión]()](PENDIENTE_LINK)
+[[Pruebas de Regresión](https://docs.google.com/document/d/1BuKC-OkZi3UzB5BasAwj4TDkgmyndkdytAHrgFj0gag/edit?usp=sharing)]
 
 ---
 
@@ -103,11 +103,25 @@ Se denominan a las pruebas de accesibilidad como "ACC-XX" que van desde la ACC-0
 
 ---
 
+### Pruebas de API (backend)
+
+Ejecución de la colección de Postman con Newman sobre la API de PintaEbook, probada como caja negra por HTTP. Incluye el flujo CRUD encadenado de Ebooks y Contenido, y pruebas negativas por recurso (payload inválido → 400, sin token → 401, usuario ajeno → 403/404). Última ejecución: 119 verificaciones, 0 fallos.
+
+[[Colección, entornos y reportes (HTML y JUnit)](https://github.com/ISPC-ProCoders-2026/Pintaebook_backend/tree/develop/tests/api)]
+
+[[Guía de ejecución de las pruebas de API](https://github.com/ISPC-ProCoders-2026/Pintaebook_backend/blob/develop/documentacion-guia/workflow_pruebas_api_postman_newman.md)]
+
+[[Issues de pruebas de API](https://github.com/ISPC-ProCoders-2026/Pintaebook_backend/issues?q=label%3AAPI)]
+
+
+---
+
 ## Herramientas
 
 Herramientas utilizadas durante las actividades de QA:
 
-* [[Postman](https://www.postman.com/)](https://www.postman.com/)
+* Postman / Newman
+* Playwright
 * Django REST Framework APIClient
 * Google OAuth Playground
 * GitHub
