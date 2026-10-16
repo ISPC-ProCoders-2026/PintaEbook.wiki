@@ -40,7 +40,7 @@ Este documento reúne los enlaces necesarios para completar la **Evidencia 6 de 
 ### Links
 
 * [ABP - Gestión y Configuración PintaEbook](https://docs.google.com/document/d/1BF_JlGPoG-qww_ZAvi_Hhb7RkEfvPQtx/edit)
-* [Evidencia 6 - Anexo ABP (HAY QUE HACERLO)](https://docs.google.com/document/d/1BWFUKYUc9hmmzGgTosWWt6wPMeWJIw8GxwHR_QD0rcU/edit?tab=t.0)
+* [Evidencia 6 - Anexo ABP](https://docs.google.com/document/d/1OBP4eXkglHwT1rH9vQYvauR7ljhdMc24ZweaNcN0vKA/edit?tab=t.0)
 * [Repositorio Backend - Commits](https://github.com/ISPC-ProCoders-2026/Pintaebook_backend/commits/develop)
 * [Repositorio Frontend - Commits](https://github.com/ISPC-ProCoders-2026/PintaEbook/commits/developer)
 * [Repositorio Backend - developer](https://github.com/ISPC-ProCoders-2026/Pintaebook_backend/tree/develop)
