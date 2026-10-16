@@ -101,6 +101,8 @@ Ejecución de 25 pruebas E2E sobre el frontend Angular (navegación y autenticac
 ### Pruebas de Accesibilidad (frontend)
 Se denominan a las pruebas de accesibilidad como "ACC-XX" que van desde la ACC-01 a la ACC-05.
 
+[[Informe de Accesibilidad](https://docs.google.com/document/d/1eKNQ56vZlDuOd7RFISWdikR3DBVXbkkZaLYo5Rhntao/edit?usp=sharing)]
+[[TC-ACCESIBILIDAD en Backlog](https://docs.google.com/spreadsheets/d/1DYcZmnM1L6yLHC9BMXF04XZMH29geTyY4OUge9QKsR8/edit?gid=712822369#gid=712822369)]
 [[Issues de pruebas Accesibilidad](https://github.com/ISPC-ProCoders-2026/PintaEbook/issues?q=label%3AAccesibilidad)]
 
 ---
