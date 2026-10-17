@@ -3,6 +3,8 @@
 **PintaEbook** es una aplicación Full Stack desarrollada para el módulo FullStack II del ISPC. 
 Su objetivo es permitir que un usuario pueda pasar de una idea o contenido inicial a un e-book estructurado y exportable, utilizando un editor visual y herramientas de Inteligencia Artificial.
 
+* [[Manual de usuario)](https://docs.google.com/document/d/1UnRAZiXPUATgewBzyoG5zzK7I5VAtgizGMBe451FVxw/edit?usp=sharing)]
+
 ##  Equipo
 
 | Integrante | Área principal |
