@@ -95,7 +95,7 @@ Registro de las pruebas de regresión ejecutadas luego de modificaciones o corre
 
 Ejecución de 25 pruebas E2E sobre el frontend Angular (navegación y autenticación, saldo de créditos, compra de créditos y planes), con API y checkout simulados. Cada grupo tiene una issue (TK131 a TK135) con el resultado, el comando utilizado y las capturas de evidencia. Los casos están registrados en las hojas de Casos de Prueba (Login - Registro y MercadoPago).
 
-[[Issues de pruebas Playwright -Automatizacion](https://github.com/ISPC-ProCoders-2026/PintaEbook/issues?q=label%3AAutomation)]
+[[Issues de pruebas Playwright -Automatizacion](https://github.com/ISPC-ProCoders-2026/PintaEbook/issues?q=label%3Aautomatizaci%C3%B3n)]
 
 ---
 
