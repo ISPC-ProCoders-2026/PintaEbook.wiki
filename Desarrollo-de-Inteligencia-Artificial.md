@@ -56,6 +56,4 @@ Trabajo final de la materia. Usamos un dataset de 7 000 registros sobre hábitos
 
 ---
 
-## Notas
 
-- Las salidas del notebook ya están guardadas, así que se pueden revisar sin ejecutarlo.
