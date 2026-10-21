@@ -29,9 +29,9 @@ Trabajo final de la materia. Usamos un dataset de 7 000 registros sobre hábitos
 | Entregable | Link |
 |---|---|
 | Notebook (Google Colab) | [Abrir notebook](https://colab.research.google.com/drive/1YymcGoV2PEVJPE0hnplOqUVwzwjEbHqb?usp=sharing) |
-| Modelo ABP (HAY QUE HACER) | [Ver documento](https://docs.google.com/document/d/1hVy1IcTM0J3o7KHr_qGLWGIWzcVqK-Vi/edit?usp=sharing) |
+| Modelo ABP | [Ver documento](https://docs.google.com/document/d/1hVy1IcTM0J3o7KHr_qGLWGIWzcVqK-Vi/edit?usp=sharing) |
 | Repositorio del proyecto | [Ver repositorio](https://github.com/ISPC-ProCoders-2026/devAi) |
-| Poster (HAY QUE HACER) | [Ver documento](https://docs.google.com/document/d/1hVy1IcTM0J3o7KHr_qGLWGIWzcVqK-Vi/edit?usp=sharing) |
+| Poster  | [Ver documento](https://docs.google.com/document/d/1hVy1IcTM0J3o7KHr_qGLWGIWzcVqK-Vi/edit?usp=sharing) |
 
 ---
 
