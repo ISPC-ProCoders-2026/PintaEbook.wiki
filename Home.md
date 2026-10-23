@@ -1,5 +1,7 @@
 ##  Inicio
 
+## [[MODELO ABP](https://docs.google.com/document/d/1jR8y4qYvlMYWNYWGOQdKaqWctr7LL27m/edit?usp=sharing&ouid=106205882444738303879&rtpof=true&sd=true)] 
+
 **PintaEbook** es una aplicación Full Stack desarrollada para el módulo FullStack II del ISPC. 
 Su objetivo es permitir que un usuario pueda pasar de una idea o contenido inicial a un e-book estructurado y exportable, utilizando un editor visual y herramientas de Inteligencia Artificial.
 
