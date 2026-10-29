@@ -17,6 +17,7 @@ Institución: Instituto Superior Politécnico Córdoba (ISPC)
 Carrera: Tecnicatura Superior en Desarrollo de Software
 
 ## [[Modelo ABP](https://docs.google.com/document/d/1ojgmxKF4y6Qa-5M62qKr5vnDKoLaNaUR/edit?usp=sharing&ouid=106205882444738303879&rtpof=true&sd=true)]
+## [[POSTER](https://canva.link/7rykoj60f87od4j)]
 
 ---
 
