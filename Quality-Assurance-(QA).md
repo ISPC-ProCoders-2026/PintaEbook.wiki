@@ -18,6 +18,7 @@ Carrera: Tecnicatura Superior en Desarrollo de Software
 
 ## [[Modelo ABP](https://docs.google.com/document/d/1ojgmxKF4y6Qa-5M62qKr5vnDKoLaNaUR/edit?usp=sharing&ouid=106205882444738303879&rtpof=true&sd=true)]
 ## [[POSTER](https://canva.link/7rykoj60f87od4j)]
+## [[Diapositivas de la Defensa](https://www.canva.com/design/DAHZWBA3D20/3dIx7ZQ6Ojm1SD8Y15m3xQ/edit)]
 
 ---
 
@@ -382,3 +383,7 @@ Herramientas utilizadas durante las actividades de QA:
 ---
 
 Esta Wiki funciona como punto de acceso a la documentación de QA y no reemplaza los documentos formales del proyecto.
+
+## [[Modelo ABP](https://docs.google.com/document/d/1ojgmxKF4y6Qa-5M62qKr5vnDKoLaNaUR/edit?usp=sharing&ouid=106205882444738303879&rtpof=true&sd=true)]
+## [[POSTER](https://canva.link/7rykoj60f87od4j)]
+## [[Diapositivas de la Defensa](https://www.canva.com/design/DAHZWBA3D20/3dIx7ZQ6Ojm1SD8Y15m3xQ/edit)]
